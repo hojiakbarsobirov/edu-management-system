@@ -32,7 +32,7 @@ const Students = () => {
     status: "active",
     enrollDate: new Date().toISOString().split('T')[0],
     payment: "",
-    balance: "0"
+    balance: ""
   };
   const [formData, setFormData] = useState(initialFormData);
 
